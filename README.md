@@ -1,0 +1,1 @@
+# Program-to-find-mean-of-given-tuple
